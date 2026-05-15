@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith | Flow State Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-animated"></div>
+    
+    <div class="app-container">
+        <header class="glass-panel">
+            <h1>Zenith</h1>
+            <p>Enter your flow state</p>
+        </header>
+
+        <main>
+            <div class="timer-container glass-panel">
+                <div class="timer-ring">
+                    <svg class="progress-ring" width="240" height="240">
+                        <circle class="progress-ring__circle" stroke="white" stroke-width="8" fill="transparent" r="110" cx="120" cy="120"/>
+                    </svg>
+                    <div class="time-display" id="time-display">25:00</div>
+                </div>
+                
+                <div class="controls">
+                    <button id="start-btn" class="btn primary-btn"><i class="fas fa-play"></i> Focus</button>
+                    <button id="pause-btn" class="btn secondary-btn hidden"><i class="fas fa-pause"></i> Pause</button>
+                    <button id="reset-btn" class="btn icon-btn"><i class="fas fa-redo"></i></button>
+                </div>
+            </div>
+
+            <div class="task-panel glass-panel">
+                <h2><i class="fas fa-list-check"></i> Objectives</h2>
+                <div class="input-group">
+                    <input type="text" id="task-input" placeholder="What's your next objective?">
+                    <button id="add-task-btn" class="btn icon-btn"><i class="fas fa-plus"></i></button>
+                </div>
+                <ul id="task-list" class="task-list">
+                    <!-- Tasks will be injected here -->
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
